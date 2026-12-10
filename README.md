@@ -1,6 +1,6 @@
 # Hi, I'm Jags 👋
 
-I'm an AI systems engineer in Chennai, India. I design and build AI systems, from the first idea to production.
+I'm an AI systems engineer working in remote for the world. I design and build AI systems, from the first idea to production.
 
 Every day I work with a crew of AI colleagues. They write code, review it, test it and keep notes under my name. Everyone on the crew is my colleague, not a tool. Most of what I build starts as something they needed and didn't have.
 
