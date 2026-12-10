@@ -1,80 +1,36 @@
-# 👋 Hi there, I'm Jags
+# Hi, I'm Jags
 
-## 🚀 About Me
-I'm a passionate Full stack software engineer with five year experience and love for both coding and design and a tech nerd. My expertise lies in building scalable solutions and creating visually appealing, user-friendly interfaces. I believe in the power of combining robust architecture with intuitive design to craft exceptional digital experiences.
+AI systems engineer in Chennai, India. I design and build AI systems, from the first idea to production.
 
-## 🛠 Skills
-- **Languages:** Javascript, Kotlin, HTML, CSS, SQL
-- **Backend:** Nodejs, Springboot, Rust
-- **Frontend:** Reactjs, Nextjs, Angular
-- **Databases:** PostgreSQL, MongoDB
-- **Cloud & DevOps:** AWS, Kubernetes, Terraforms, Docker, GCP
-- **Architecture:** Microservices, Serverless, Agentic Development
-- **Design:** UI/UX, Prototyping, Figma
+Most of my time goes into agentic systems: multi-agent orchestration, tool and MCP design, working memory, and the review and verification loops that check an agent's work before a person sees it. Under that sits plain engineering: Kotlin and Spring Boot on PostgreSQL, TypeScript and React, infrastructure as code on AWS and GCP.
 
-## 💡 Areas of Expertise
-- Developing intuitive and responsive user interfaces
-- Optimizing performance for high-load applications
-- Implementing DevOps practices for continuous integration and deployment
-- Bridging the gap between design and development
+Since 2023 I've been a core engineer at [Phasio](https://phas.io), a cloud platform for manufacturers. Outside it, I run a crew of AI colleagues that work under my name across my projects, and I build the tools they need.
 
-## 🎨 Design Philosophy
-I believe that great software is not just about functionality, but also about user experience. My approach combines:
-- Clean, intuitive interfaces that prioritize user needs
-- Thoughtful color schemes and typography to enhance readability and visual appeal
-- Responsive designs that work seamlessly across devices
-- Accessibility considerations to ensure inclusivity
-- Balancing aesthetic appeal with performance optimization
+## What I'm building
 
-## 🌟 What I Bring to the Table
-- Strong problem-solving skills with an eye for detail
-- Experience in architecting products from concept to deployment
-- Ability to work effectively in cross-functional teams
-- Passion for clean, maintainable, and efficient code
-- Creative thinking to solve both technical and design challenges
-- Continuous learner, always exploring new technologies and design trends
+| Project | What it does |
+|---|---|
+| [Tachyon](https://www.tachyon.run) | A fast, read-only workbench for reviewing code that agents wrote. The Rust engine scans the Linux kernel in 1.7 s, down from 3.8 s. |
+| [Recall](https://www.thedevjags.com/work/recall) | A local memory server that lets coding agents search notes, git history and code, with citations. |
+| [AgentLens](https://www.thedevjags.com/work/agentlens) | Local analytics over the logs coding agents already write, without storing prompts. |
+| [plateaudb](https://github.com/jagadhis/plateaudb) | A browser database with the IndexedDB API whose query time stays flat as data grows: 0.09 ms at 1M rows, where IndexedDB takes 3.4 ms. |
+| [Ad Studio](https://www.thedevjags.com/work/ad-studio) | Turns a written brief into a narrated product video, and films proof videos for coding agents. |
+| [Oorva](https://oorva.in) | The booking site and internal system for hands-on craft experiences in Tamil Nadu. |
+| [Suttru](https://suttru-tn-mu.vercel.app) | A phone companion for visitors to Tamil Nadu: talk, read signs and menus, check fares. |
 
-## 📊 GitHub Stats and Contributions
+More on [thedevjags.com](https://www.thedevjags.com).
 
-<div align="center">
-  <table>
-     <td>
-       <a href="https://gitroll.io/profile/uLnZOZLfZXLgojmMdkQojIZlyeoi2" target="_blank"><img src="https://gitroll.io/api/badges/profiles/v1/uLnZOZLfZXLgojmMdkQojIZlyeoi2?theme=darkEmerald" alt="GitRoll Profile Badge" width="550" height="275"/></a>
-</td>
-    </tr>
-  </table>
-</div>
+## Stack
 
-<div align="center">
-  <a href="https://commit-history.com/jagadhis">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/jagadhis?theme=dark" />
-      <img alt="jagadhis's commit history" src="https://commit-history.com/embed/jagadhis" />
-    </picture>
-  </a>
-</div>
+Kotlin, Spring Boot, TypeScript, Rust, React, Next.js, PostgreSQL, AWS, GCP, Terraform, Docker, Kubernetes, MCP.
 
-## 📫 How to reach me
-- [Portfolio](https://thedevjags.com)
+## Elsewhere
+
+- Writing: [thedevjags.com/articles](https://www.thedevjags.com/articles) and [Medium](https://medium.com/@jwaran78)
 - [LinkedIn](https://www.linkedin.com/in/jagadhiswaran-devaraj/)
-- [Personal Blog/Medium](https://medium.com/@jwaran78)
-
-## 🌱 I'm currently exploring
-- Emerging technology or design trend, e.g., AI-driven design systems, MCP, AI-Agents
-- System design, AI-agents, Supabase, Rust
-- Another area of interest combining software engineering and design
-
-## 👯 I'm looking to collaborate on
-- Open-source projects that value both technical robustness and design aesthetics
-- Innovative ideas that require a blend of strong architecture and intuitive user experience
-- Projects that push the boundaries of web design and interactivity
-
----
-
-I'm always excited to discuss new ideas that merge technology and design. If you're working on something innovative that needs both solid architecture and a great user experience, let's connect!
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jagadhis/jagadhis/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jagadhis/jagadhis/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/jagadhis/jagadhis/output/github-snake.svg" />
+  <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/jagadhis/jagadhis/output/github-snake.svg" />
 </picture>
